@@ -11,8 +11,12 @@ export default class DadosProduto{
 
         json_para_objeto.forEach( (element) => {
 
-            let produto = new Produto(element.codigo, element.descricao, 
-                element.marca,element.valor);
+            let produto = new Produto(
+                element.codigo, 
+                element.descricao, 
+                element.marca,
+                element.valor
+            );
 
             listaProdutos.push(produto);
         });

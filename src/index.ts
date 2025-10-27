@@ -19,11 +19,20 @@ const incluirProduto = new Produto(
 console.log("-------- Salvar Produto ------");
 repositorio.salvar(incluirProduto);
 console.log(repositorio.listarTodos());
+//Salva o registo já adicionado
+console.log("-------- Salvar Produto já adicionado ------");
+repositorio.salvar(incluirProduto);
+console.log(repositorio.listarTodos());
+
 
 //Busca pelo Codigo
 console.log("-------- Buscar por Codigo ------");
 const buscaCodig = repositorio.buscarPorCodigo(2);
 console.log(buscaCodig);
+//Busca pelo Codigo com erro
+console.log("-------- Buscar por Codigo com Erro ------");
+const buscaCodig2 = repositorio.buscarPorCodigo(20);
+console.log(buscaCodig2);
 
 //Atualizar registro
 console.log("-------- Atualizar Registro ------");
@@ -35,4 +44,4 @@ console.log(repositorio.listarTodos());
 //Excluir registro
 console.log("-------- Excluir Registro ------");
 repositorio.excluir(2);
-console.log(repositorio.listarTodos());
+//console.log(repositorio.listarTodos());
